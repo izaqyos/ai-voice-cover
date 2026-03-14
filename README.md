@@ -111,6 +111,14 @@ may_19/
     └── technical-deep-dive.md
 ```
 
+## Presentation
+
+A visual showcase of the project is available as a GitHub Pages site:
+
+**[https://izaqyos.github.io/ai-voice-cover/](https://izaqyos.github.io/ai-voice-cover/)**
+
+Navigate with arrow keys or click through 9 slides covering the pipeline, tech stack, and Apple Silicon challenges. Source is in `presentation/`.
+
 ## Known Limitations
 
 - **macOS only** -- tested exclusively on macOS with Apple Silicon (M4 Pro). Linux/Windows would need different dependency handling.
