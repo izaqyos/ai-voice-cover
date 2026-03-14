@@ -1,0 +1,64 @@
+# ─── Node ─────────────────────────────────────────────────────────────────────
+node_modules/
+presentation/dist/
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ─── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+demucs-project/venv/
+Retrieval-based-Voice-Conversion-WebUI/.venv/
+
+# ─── Audio artifacts (large, reproducible) ────────────────────────────────────
+*.wav
+*.mp3
+*.mp4
+*.flac
+*.ogg
+separated/
+converted_vocals.*
+final_output.*
+test_*.wav
+
+# ─── Voice samples (PII — contains identifiable voice data) ──────────────────
+may_voice_sample.wav
+May_Voice_Sample.mp4
+training_audio/
+
+# ─── Copyrighted input music (IP-sensitive) ──────────────────────────────────
+eliad_yom_huledet.*
+
+# ─── Model weights & training artifacts (large, reproducible) ─────────────────
+Retrieval-based-Voice-Conversion-WebUI/assets/weights/*.pth
+Retrieval-based-Voice-Conversion-WebUI/assets/hubert/
+Retrieval-based-Voice-Conversion-WebUI/assets/pretrained/
+Retrieval-based-Voice-Conversion-WebUI/assets/pretrained_v2/
+Retrieval-based-Voice-Conversion-WebUI/assets/rmvpe/
+Retrieval-based-Voice-Conversion-WebUI/assets/uvr5_weights/
+Retrieval-based-Voice-Conversion-WebUI/logs/may_voice/
+Retrieval-based-Voice-Conversion-WebUI/logs/mute/
+*.index
+*.npy
+
+# ─── RVC (cloned upstream repo — track patches separately) ───────────────────
+Retrieval-based-Voice-Conversion-WebUI/
+# Our modifications are saved in patches/rvc/
+
+# ─── OS / IDE ─────────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+.env
+.claude/
+.pytest_cache/
